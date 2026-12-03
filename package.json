@@ -1,6 +1,6 @@
 {
   "name": "@sharpapi/n8n-nodes-invoice-parser",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "n8n community node for SharpAPI: extract structured data from invoices and delivery orders with AI OCR",
   "keywords": [
     "n8n-community-node-package",
